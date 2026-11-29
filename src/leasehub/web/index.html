@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>商场快闪铺位配对</title>
+  <link rel="stylesheet" href="/static/desk.css">
+  <script type="module" src="/static/desk.js"></script>
+</head>
+<body>
+<div id="desk">
+<header id="mast"><p>商业体招商经理</p><h1>商场快闪铺位配对</h1><p>按用电、工期和租金筛选适合咖啡展台的短租铺位</p></header>
+<section class="panel" id="form" aria-label="业务请求">
+  <form id="replay" class="form-inner">
+    <label>回放单据<select id="scenario"></select></label>
+    <label class="query-label">入驻申请<input id="query" type="text" required maxlength="180"></label>
+    <details class="limits"><summary>业务限制</summary><div class="fields"><label>供电 <small>kW</small><input id="threshold-0" type="number" min="0" max="10000000" required></label><label>租金 <small>元/日</small><input id="threshold-1" type="number" min="0" max="10000000" required></label><label>可布展 <small>小时</small><input id="threshold-2" type="number" min="0" max="10000000" required></label></div></details>
+    <button id="run" type="submit">回放</button>
+    <button id="download" type="button" disabled>下载交接单</button>
+  </form>
+</section>
+<nav class="panel" id="nav" aria-label="业务环节"></nav>
+<section class="kpis" id="kpis" aria-label="候选进度"></section>
+<section class="panel" id="chart" aria-labelledby="view-title"><h2 id="view-title">机电容量轨与交班日志</h2><div id="vista"></div></section>
+<section class="panel" id="items"><h2 id="stage-title"></h2><p id="record-count"></p><div id="list"></div></section>
+<footer id="status"><span aria-live="polite" role="status" id="status-text">正在载入</span><span id="case-name"></span><code id="digest"></code></footer>
+</div>
+</body>
+</html>

@@ -1,0 +1,458 @@
+{
+  "records": [
+    {
+      "code": "K11",
+      "title": "中庭西侧咖啡快闪",
+      "description": "咖啡 快闪 周末岛台 柜台",
+      "group": "A区",
+      "measures": [
+        28,
+        3200,
+        22
+      ],
+      "permits": [
+        "给排水"
+      ],
+      "grade": 87,
+      "observations": 9,
+      "effective": [
+        30,
+        205
+      ],
+      "recorded": 38,
+      "revision": 1,
+      "readers": [],
+      "facts": {
+        "single_phase": 11,
+        "certificate_kw": 28,
+        "surcharge": 80
+      }
+    },
+    {
+      "code": "K13",
+      "title": "南门连廊咖啡快闪",
+      "description": "外摆 咖啡 快闪 导流",
+      "group": "B区",
+      "measures": [
+        22,
+        2700,
+        12
+      ],
+      "permits": [
+        "给排水"
+      ],
+      "grade": 75,
+      "observations": 7,
+      "effective": [
+        30,
+        205
+      ],
+      "recorded": 38,
+      "revision": 1,
+      "readers": [],
+      "facts": {
+        "single_phase": 16,
+        "certificate_kw": 22,
+        "surcharge": 260
+      }
+    },
+    {
+      "code": "K02",
+      "title": "北馆烘焙快闪",
+      "description": "咖啡 快闪 烘焙 临街",
+      "group": "C区",
+      "measures": [
+        17,
+        2300,
+        10
+      ],
+      "permits": [
+        "给排水"
+      ],
+      "grade": 94,
+      "observations": 8,
+      "effective": [
+        30,
+        205
+      ],
+      "recorded": 38,
+      "revision": 1,
+      "readers": [],
+      "facts": {
+        "single_phase": 7,
+        "certificate_kw": 17,
+        "surcharge": 0
+      }
+    },
+    {
+      "code": "K27",
+      "title": "扶梯侧咖啡快闪",
+      "description": "咖啡 快闪 新店",
+      "group": "A区",
+      "measures": [
+        23,
+        3500,
+        8
+      ],
+      "permits": [
+        "给排水"
+      ],
+      "grade": 83,
+      "observations": 7,
+      "effective": [
+        30,
+        205
+      ],
+      "recorded": 38,
+      "revision": 1,
+      "readers": [],
+      "facts": {
+        "single_phase": 16,
+        "certificate_kw": 23,
+        "surcharge": 110
+      }
+    },
+    {
+      "code": "G81",
+      "title": "中央厨房咖啡工坊",
+      "description": "咖啡 快闪 古早烘焙",
+      "group": "后场",
+      "measures": [
+        34,
+        2900,
+        19
+      ],
+      "permits": [
+        "给排水",
+        "重油烟"
+      ],
+      "grade": 91,
+      "observations": 5,
+      "effective": [
+        30,
+        205
+      ],
+      "recorded": 38,
+      "revision": 1,
+      "readers": [],
+      "facts": {
+        "single_phase": 14,
+        "certificate_kw": 34,
+        "surcharge": 0
+      }
+    },
+    {
+      "code": "W32",
+      "title": "东门旗舰陈列",
+      "description": "咖啡 品牌 快闪 主通道",
+      "group": "B区",
+      "measures": [
+        26,
+        5200,
+        20
+      ],
+      "permits": [
+        "给排水"
+      ],
+      "grade": 93,
+      "observations": 10,
+      "effective": [
+        30,
+        205
+      ],
+      "recorded": 38,
+      "revision": 1,
+      "readers": [],
+      "facts": {
+        "single_phase": 13,
+        "certificate_kw": 26,
+        "surcharge": 0
+      }
+    },
+    {
+      "code": "Z19",
+      "title": "服饰临租铺",
+      "description": "服装 夏季 展售",
+      "group": "C区",
+      "measures": [
+        30,
+        2100,
+        12
+      ],
+      "permits": [
+        "储物"
+      ],
+      "grade": 97,
+      "observations": 4,
+      "effective": [
+        30,
+        205
+      ],
+      "recorded": 38,
+      "revision": 1,
+      "readers": [],
+      "facts": {
+        "single_phase": 15,
+        "certificate_kw": 30,
+        "surcharge": 100
+      }
+    },
+    {
+      "code": "R24",
+      "title": "中庭北侧净铺",
+      "description": "咖啡 快闪 中庭",
+      "group": "A区",
+      "measures": [
+        21,
+        3000,
+        13
+      ],
+      "permits": [
+        "给排水"
+      ],
+      "grade": 82,
+      "observations": 6,
+      "effective": [
+        30,
+        205
+      ],
+      "recorded": 38,
+      "revision": 1,
+      "readers": [],
+      "facts": {
+        "single_phase": 18,
+        "certificate_kw": 21,
+        "surcharge": 200
+      }
+    },
+    {
+      "code": "K11",
+      "title": "中庭西侧咖啡快闪",
+      "description": "咖啡 快闪 周末岛台 柜台",
+      "group": "A区",
+      "measures": [
+        28,
+        3200,
+        22
+      ],
+      "permits": [
+        "给排水"
+      ],
+      "grade": 90,
+      "observations": 9,
+      "effective": [
+        110,
+        205
+      ],
+      "recorded": 116,
+      "revision": 2,
+      "readers": [],
+      "facts": {
+        "single_phase": 11,
+        "certificate_kw": 28,
+        "surcharge": 80
+      }
+    },
+    {
+      "code": "K11",
+      "title": "中庭西侧咖啡快闪",
+      "description": "咖啡 快闪 周末岛台 柜台",
+      "group": "A区",
+      "measures": [
+        28,
+        3200,
+        22
+      ],
+      "permits": [
+        "给排水"
+      ],
+      "grade": 87,
+      "observations": 9,
+      "effective": [
+        110,
+        205
+      ],
+      "recorded": 138,
+      "revision": 3,
+      "readers": [],
+      "facts": {
+        "single_phase": 11,
+        "certificate_kw": 28,
+        "surcharge": 80
+      },
+      "withdrawn": true
+    },
+    {
+      "code": "ARC-K13",
+      "title": "归档 南门连廊咖啡快闪",
+      "description": "外摆 咖啡 快闪 导流",
+      "group": "B区",
+      "measures": [
+        22,
+        2700,
+        12
+      ],
+      "permits": [
+        "给排水"
+      ],
+      "grade": 75,
+      "observations": 7,
+      "effective": [
+        0,
+        118
+      ],
+      "recorded": 4,
+      "revision": 1,
+      "readers": [],
+      "facts": {
+        "single_phase": 16,
+        "certificate_kw": 22,
+        "surcharge": 260
+      }
+    },
+    {
+      "code": "RES-K02",
+      "title": "未授权 北馆烘焙快闪",
+      "description": "咖啡 快闪 烘焙 临街",
+      "group": "C区",
+      "measures": [
+        17,
+        2300,
+        10
+      ],
+      "permits": [
+        "给排水"
+      ],
+      "grade": 94,
+      "observations": 8,
+      "effective": [
+        30,
+        205
+      ],
+      "recorded": 38,
+      "revision": 1,
+      "readers": [
+        "archive"
+      ],
+      "facts": {
+        "single_phase": 7,
+        "certificate_kw": 17,
+        "surcharge": 0
+      }
+    },
+    {
+      "code": "INCOMPLETE",
+      "title": "北馆烘焙快闪",
+      "description": "咖啡 快闪 烘焙 临街",
+      "group": "C区",
+      "measures": [
+        null,
+        4
+      ],
+      "permits": [
+        "给排水"
+      ],
+      "grade": 94,
+      "observations": 8,
+      "effective": [
+        30,
+        205
+      ],
+      "recorded": 38,
+      "revision": 1,
+      "readers": [],
+      "facts": {
+        "single_phase": 7,
+        "certificate_kw": 17,
+        "surcharge": 0
+      }
+    },
+    {
+      "code": "HOLD-K13",
+      "title": "预订 南门连廊咖啡快闪",
+      "description": "外摆 咖啡 快闪 导流",
+      "group": "B区",
+      "measures": [
+        22,
+        2700,
+        12
+      ],
+      "permits": [
+        "给排水"
+      ],
+      "grade": 75,
+      "observations": 7,
+      "effective": [
+        30,
+        125
+      ],
+      "recorded": 38,
+      "revision": 1,
+      "readers": [],
+      "facts": {
+        "single_phase": 16,
+        "certificate_kw": 22,
+        "surcharge": 260
+      },
+      "reservations": [
+        [
+          123,
+          125
+        ]
+      ]
+    }
+  ],
+  "cases": [
+    {
+      "id": "baseline",
+      "label": "本班常规单",
+      "request": {
+        "query": "咖啡 快闪",
+        "as_of": 120,
+        "limit": 3
+      },
+      "judgments": {
+        "K11": 3,
+        "K13": 2,
+        "K02": 2,
+        "K27": 0,
+        "G81": 0,
+        "W32": 0,
+        "Z19": 0,
+        "R24": 1
+      }
+    },
+    {
+      "id": "exception",
+      "label": "准入条件异常",
+      "request": {
+        "query": "咖啡 快闪",
+        "as_of": 120,
+        "limit": 3,
+        "essentials": [
+          "缺失的补充验收章"
+        ]
+      },
+      "judgments": {}
+    },
+    {
+      "id": "late",
+      "label": "变更后交接",
+      "request": {
+        "query": "咖啡 快闪",
+        "as_of": 144,
+        "limit": 2
+      },
+      "judgments": {
+        "K11": 3,
+        "K13": 2,
+        "K02": 2,
+        "K27": 0,
+        "G81": 0,
+        "W32": 0,
+        "Z19": 0,
+        "R24": 1
+      }
+    }
+  ]
+}
